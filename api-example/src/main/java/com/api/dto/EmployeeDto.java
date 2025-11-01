@@ -5,6 +5,8 @@ import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
+
+//It is the DTO class of the employee entity
 public class EmployeeDto {
 
     private Long id;
